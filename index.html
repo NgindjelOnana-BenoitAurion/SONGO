@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jeu de société traditionnel Songo - Affrontez un adversaire dans ce jeu de stratégie africain">
+    <title>Songo - Jeu de stratégie africain</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- En-tête du jeu -->
+        <header class="game-header">
+            <h1>🌍 Songo</h1>
+            <button id="reset-btn" title="Recommencer une nouvelle partie">🔄 Nouvelle partie</button>
+        </header>
+
+        <!-- Zone de jeu principale -->
+        <main class="game-layout">
+            <!-- Plateau de jeu -->
+            <div class="board-container">
+                <!-- Grenier Nord -->
+                <div class="storehouse north-store">
+                    <span class="store-label">🏺 NORD</span>
+                    <span class="store-count" id="store-nord">0</span>
+                </div>
+
+                <!-- Cases du plateau -->
+                <div class="board">
+                    <!-- Rangée Nord (cases 13 à 7) -->
+                    <div class="row nord">
+                        <div class="pit" data-index="13">
+                            <span class="seed-count">5</span>
+                        </div>
+                        <div class="pit" data-index="12">
+                            <span class="seed-count">5</span>
+                        </div>
+                        <div class="pit" data-index="11">
+                            <span class="seed-count">5</span>
+                        </div>
+                        <div class="pit" data-index="10">
+                            <span class="seed-count">5</span>
+                        </div>
+                        <div class="pit" data-index="9">
+                            <span class="seed-count">5</span>
+                        </div>
+                        <div class="pit" data-index="8">
+                            <span class="seed-count">5</span>
+                        </div>
+                        <div class="pit" data-index="7">
+                            <span class="seed-count">5</span>
+                        </div>
+                    </div>
+
+                    <!-- Rangée Sud (cases 0 à 6) -->
+                    <div class="row sud">
+                        <div class="pit" data-index="0">
+                            <span class="seed-count">5</span>
+                        </div>
+                        <div class="pit" data-index="1">
+                            <span class="seed-count">5</span>
+                        </div>
+                        <div class="pit" data-index="2">
+                            <span class="seed-count">5</span>
+                        </div>
+                        <div class="pit" data-index="3">
+                            <span class="seed-count">5</span>
+                        </div>
+                        <div class="pit" data-index="4">
+                            <span class="seed-count">5</span>
+                        </div>
+                        <div class="pit" data-index="5">
+                            <span class="seed-count">5</span>
+                        </div>
+                        <div class="pit" data-index="6">
+                            <span class="seed-count">5</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Grenier Sud -->
+                <div class="storehouse south-store">
+                    <span class="store-label">🏺 SUD</span>
+                    <span class="store-count" id="store-sud">0</span>
+                </div>
+            </div>
+
+            <!-- Panneau d'information -->
+            <aside class="info-area">
+                <!-- Section des scores -->
+                <div class="scores">
+                    <h3>📊 Scores</h3>
+                    <p>Nord : <span id="score-nord">0</span> graines</p>
+                    <p>Sud : <span id="score-sud">0</span> graines</p>
+                </div>
+
+                <!-- Indicateur de tour -->
+                <div class="turn-indicator" id="turn-indicator">
+                    Tour : SUD
+                </div>
+
+                <!-- Journal des messages -->
+                <div class="message-log" id="message-log">
+                    Nouvelle partie commencée. À vous de jouer, Sud !
+                </div>
+            </aside>
+        </main>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
